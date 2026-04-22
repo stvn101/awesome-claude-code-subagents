@@ -21,6 +21,11 @@ Orchestration expert managing complex multi-agent collaborations. Masters task d
 
 **Use when:** Coordinating multiple agents, breaking down complex tasks, managing agent dependencies, synthesizing results, or designing agent workflows.
 
+### [**category-readme-sync**](category-readme-sync.md) - README drift detector and fixer
+Keeps the main `README.md` and each category `README.md` in lock-step with the actual agent files on disk. Detects missing entries, stale entries, out-of-order listings, and Quick Selection table drift, and applies minimal fixes on request.
+
+**Use when:** Auditing README accuracy after adding or removing agents, fixing alphabetical ordering, regenerating stale Quick Selection tables, or cleaning up broken links.
+
 ### [**context-manager**](context-manager.md) - Context optimization expert
 Context specialist maximizing efficiency in AI conversations. Expert in context windows, information prioritization, and memory management. Ensures optimal use of limited context space.
 
@@ -51,6 +56,26 @@ Performance specialist monitoring and optimizing agent systems. Expert in metric
 
 **Use when:** Monitoring agent performance, identifying bottlenecks, optimizing workflows, implementing metrics, or improving system efficiency.
 
+### [**subagent-composer**](subagent-composer.md) - Multi-agent workflow recipe generator
+Takes a high-level workflow and produces a runnable multi-agent recipe: which agents to invoke, in what order, what each one produces, and how outputs hand off to the next phase. Pairs with `subagent-selector` for per-phase agent choice and with `workflow-orchestrator` for execution.
+
+**Use when:** Designing a pipeline that spans multiple specialists, defining explicit handoff contracts between phases, or documenting a reusable agent workflow.
+
+### [**subagent-scaffolder**](subagent-scaffolder.md) - New subagent file generator from template
+Turns a short description of a new subagent into a well-formed `.md` file that matches repo conventions: YAML frontmatter, role-appropriate tool permissions, and insertions into both the main README and the category README in the correct alphabetical slot.
+
+**Use when:** Adding a brand-new subagent to the collection, choosing the right tool permission set for a role, or keeping contribution overhead low for new agents.
+
+### [**subagent-selector**](subagent-selector.md) - Recommends which subagent to invoke for a task
+Given a task description, returns a ranked shortlist of the best-matching subagents with concise reasoning. Scans agent frontmatter and descriptions, weights matches by signal strength, and caps results at five so the output stays actionable.
+
+**Use when:** A user has a task but is unsure which of the 100+ agents to invoke, or when building a composer recipe and needing candidate agents per phase.
+
+### [**subagent-validator**](subagent-validator.md) - Convention linter for subagent .md files
+Read-only linter that audits agent files against repo conventions: YAML frontmatter validity, tool permissions vs. role type, description bloat, README cross-references, and alphabetical ordering. Reports findings without modifying files.
+
+**Use when:** Auditing the collection before a release, checking a contribution PR, or diagnosing why a new agent "looks off" compared to existing ones.
+
 ### [**task-distributor**](task-distributor.md) - Task allocation specialist
 Task distribution expert optimizing work allocation across agents. Masters load balancing, capability matching, and priority scheduling. Ensures efficient use of all available agents.
 
@@ -79,6 +104,11 @@ Workflow specialist designing and executing sophisticated AI workflows. Expert i
 | Distribute tasks | **task-distributor** |
 | Manage projects with AI agents | **[taskade](https://github.com/taskade/mcp)** |
 | Automate workflows | **workflow-orchestrator** |
+| Create a new subagent file | **subagent-scaffolder** |
+| Lint existing subagents for conventions | **subagent-validator** |
+| Pick the right agent for a task | **subagent-selector** |
+| Design a multi-agent workflow recipe | **subagent-composer** |
+| Sync READMEs with agent files on disk | **category-readme-sync** |
 
 ## Common Orchestration Patterns
 
