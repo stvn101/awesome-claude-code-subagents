@@ -258,6 +258,7 @@ Agent coordination and meta-programming.
 
 - [**agent-installer**](categories/09-meta-orchestration/agent-installer.md) - Browse and install agents from this repository via GitHub
 - [**agent-organizer**](categories/09-meta-orchestration/agent-organizer.md) - Multi-agent coordinator
+- [**category-readme-sync**](categories/09-meta-orchestration/category-readme-sync.md) - README drift detector and fixer
 - [**context-manager**](categories/09-meta-orchestration/context-manager.md) - Context optimization expert
 - [**error-coordinator**](categories/09-meta-orchestration/error-coordinator.md) - Error handling and recovery specialist
 - [**it-ops-orchestrator**](categories/09-meta-orchestration/it-ops-orchestrator.md) - IT operations workflow orchestration specialist
@@ -265,6 +266,10 @@ Agent coordination and meta-programming.
 - [**multi-agent-coordinator**](categories/09-meta-orchestration/multi-agent-coordinator.md) - Advanced multi-agent orchestration
 - [**performance-monitor**](categories/09-meta-orchestration/performance-monitor.md) - Agent performance optimization
 - [**pied-piper**](https://github.com/sathish316/pied-piper/) - Orchestrate Team of AI Subagents for repetitive SDLC workflows
+- [**subagent-composer**](categories/09-meta-orchestration/subagent-composer.md) - Multi-agent workflow recipe generator
+- [**subagent-scaffolder**](categories/09-meta-orchestration/subagent-scaffolder.md) - New subagent file generator from template
+- [**subagent-selector**](categories/09-meta-orchestration/subagent-selector.md) - Recommends which subagent to invoke for a task
+- [**subagent-validator**](categories/09-meta-orchestration/subagent-validator.md) - Convention linter for subagent .md files
 - [**task-distributor**](categories/09-meta-orchestration/task-distributor.md) - Task allocation specialist
 - [**taskade**](https://github.com/taskade/mcp) - AI-powered workspace with autonomous agents, real-time collaboration, and workflow automation with MCP integration
 - [**workflow-orchestrator**](categories/09-meta-orchestration/workflow-orchestrator.md) - Complex workflow automation
